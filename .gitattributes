@@ -1,0 +1,14 @@
+# 统一换行符，避免 Windows 与 macOS/Linux 来回改文件产生无意义的差异
+* text=auto
+
+# Python 脚本与文档按文本处理
+*.py text
+*.md text
+*.json text
+*.sh text eol=lf
+
+# 图片按二进制处理，禁止换行转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
