@@ -1,0 +1,12 @@
+{
+  "slug": "tencentcloud-ocr-questionmarkagent",
+  "name": "腾讯云试题批改Agent（社区合并增强版）",
+  "version": "1.1.0-enhanced",
+  "source": "community-merged",
+  "namespace": "community",
+  "canonicalName": "@community/tencentcloud-ocr-questionmarkagent-merged",
+  "labels": {
+    "requires_api_key": "true"
+  },
+  "note": "非腾讯云官方发布。由官方 1.0.3 + 本地 v1.1.0 + 社区增强版合并。原包 namespace 为 tencent-adm，为避免冒充官方已改为 community。"
+}

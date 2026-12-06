@@ -1,0 +1,11 @@
+{
+  "slug": "tencentcloud-ocr-questionmarkagent",
+  "version": "1.1.0-enhanced",
+  "publishedAt": 1783673375882,
+  "ownerId": "544134",
+  "baseVersion": "1.0.3",
+  "localModified": true,
+  "communityEnhanced": true,
+  "modifiedAt": "2026-12-06",
+  "note": "社区合并版：以官方 1.0.3 为基础，合并本地 v1.1.0（2026-11 新参数与解析）与社区增强版（答题卡回退解析、作文批改、统一入口）。非腾讯云官方发布。"
+}

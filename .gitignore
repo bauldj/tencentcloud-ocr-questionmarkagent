@@ -1,0 +1,23 @@
+# 密钥与本地缓存，绝不入库
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 生成的中间产物
+graded/
+output/
+*.log
